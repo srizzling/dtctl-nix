@@ -1,21 +1,21 @@
 {
   "assets": {
     "aarch64-darwin": {
-      "sha256": "c39dbd24ee1bed07cb721b2389f807db5fd290e81821c8a58bb90561266882ac",
-      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.50.0/dtctl_0.50.0_darwin_arm64.tar.gz"
+      "sha256": "96ed2ce5bcec32c98016b3814efa5457bcdfdf6171c3766737c0e4e76a9e3f18",
+      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.51.0/dtctl_0.51.0_darwin_arm64.tar.gz"
     },
     "aarch64-linux": {
-      "sha256": "69187574aa2f9d2b03ceb7a9d3359be976146dd8c609e554b0d751b699e9c478",
-      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.50.0/dtctl_0.50.0_linux_arm64.tar.gz"
+      "sha256": "d6776b54e28e3c0c4df3cfd6a824e273d5496d4fa542c49ac1057eb50932dc45",
+      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.51.0/dtctl_0.51.0_linux_arm64.tar.gz"
     },
     "x86_64-darwin": {
-      "sha256": "3aeeef081c68e1918ecab2f865c83a73e6eed37a3b23dc1f600398c711441540",
-      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.50.0/dtctl_0.50.0_darwin_amd64.tar.gz"
+      "sha256": "25448303cf130a6f1711ff47a91f261b065d8cfdbf48065791bc1ead64092ae8",
+      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.51.0/dtctl_0.51.0_darwin_amd64.tar.gz"
     },
     "x86_64-linux": {
-      "sha256": "9f96179432f9c95ce5abda76b2109250760d2b6e2a9775ddcfc42604a377f20d",
-      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.50.0/dtctl_0.50.0_linux_amd64.tar.gz"
+      "sha256": "6eda9ae70b1990731efdc20e210b3c916b4bece9a6c55c8083623a096b720841",
+      "url": "https://github.com/Dynatrace/dtctl/releases/download/v0.51.0/dtctl_0.51.0_linux_amd64.tar.gz"
     }
   },
-  "version": "0.50.0"
+  "version": "0.51.0"
 }
